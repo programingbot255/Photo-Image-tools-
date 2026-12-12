@@ -1,0 +1,86 @@
+{
+  "background_color": "#f4f6f3",
+  "categories": [
+    "utilities",
+    "photo",
+    "productivity"
+  ],
+  "description": "Free photo, PDF and Excel converter tools that run on your device: enhance photos, passport photo maker, compress to exact KB, background remover, Bangla/English OCR and more. No uploads, no sign-up.",
+  "dir": "ltr",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "assets/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "assets/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "192x192",
+      "src": "assets/maskable-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "assets/maskable-512.png",
+      "type": "image/png"
+    }
+  ],
+  "id": ".",
+  "lang": "en",
+  "name": "Photo & Image Tools",
+  "orientation": "any",
+  "scope": ".",
+  "short_name": "Photo Tools",
+  "shortcuts": [
+    {
+      "description": "Make a 300x300 admission or passport photo",
+      "icons": [
+        {
+          "sizes": "192x192",
+          "src": "assets/icon-192.png",
+          "type": "image/png"
+        }
+      ],
+      "name": "Passport photo",
+      "short_name": "Passport",
+      "url": "./#panel-passport"
+    },
+    {
+      "description": "Compress an image to an exact KB size",
+      "icons": [
+        {
+          "sizes": "192x192",
+          "src": "assets/icon-192.png",
+          "type": "image/png"
+        }
+      ],
+      "name": "Compress to KB",
+      "short_name": "Exact KB",
+      "url": "./#panel-kb"
+    },
+    {
+      "description": "Enhance and AI-enlarge a photo",
+      "icons": [
+        {
+          "sizes": "192x192",
+          "src": "assets/icon-192.png",
+          "type": "image/png"
+        }
+      ],
+      "name": "Photo enhancer",
+      "short_name": "Enhancer",
+      "url": "./#panel-enhance"
+    }
+  ],
+  "start_url": ".",
+  "theme_color": "#0d7a55"
+}
