@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#005e47"/>
+  <g transform="translate(-38 -38) scale(1.15)">
+  <g fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M176 154c34-34 82-52 132-48 22 2 42 8 60 19"/>
+    <path d="M360 92l14 42-44 6"/>
+    <path d="M336 358c-34 34-82 52-132 48-22-2-42-8-60-19"/>
+    <path d="M152 420l-14-42 44-6"/>
+  </g>
+  <rect x="72" y="190" width="176" height="132" rx="18" fill="none" stroke="#ffffff" stroke-width="20"/>
+  <circle cx="116" cy="232" r="15" fill="#ffffff"/>
+  <g stroke="#ffffff" stroke-width="7" stroke-linecap="round">
+    <path d="M116 202v-12M92 214l-9-9M140 214l9-9M86 232H74M146 232h12M94 252l-8 8M138 252l8 8"/>
+  </g>
+  <path d="M72 322l58-58 34 34 28-26 56 50z" fill="#ffffff"/>
+  <path d="M292 190h92l56 56v76h-148z" fill="none" stroke="#ffffff" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M384 190v56h56" fill="none" stroke="#ffffff" stroke-width="20" stroke-linejoin="round"/>
+  <g stroke="#ffffff" stroke-width="18" stroke-linecap="round">
+    <path d="M322 268h88M322 300h88"/>
+  </g>
+  </g>
+</svg>

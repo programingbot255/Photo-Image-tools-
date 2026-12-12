@@ -11,27 +11,15 @@
   "icons": [
     {
       "purpose": "any",
-      "sizes": "192x192",
-      "src": "assets/icon-192.png",
-      "type": "image/png"
-    },
-    {
-      "purpose": "any",
-      "sizes": "512x512",
-      "src": "assets/icon-512.png",
-      "type": "image/png"
+      "sizes": "any",
+      "src": "assets/icon.svg",
+      "type": "image/svg+xml"
     },
     {
       "purpose": "maskable",
-      "sizes": "192x192",
-      "src": "assets/maskable-192.png",
-      "type": "image/png"
-    },
-    {
-      "purpose": "maskable",
-      "sizes": "512x512",
-      "src": "assets/maskable-512.png",
-      "type": "image/png"
+      "sizes": "any",
+      "src": "assets/maskable.svg",
+      "type": "image/svg+xml"
     }
   ],
   "id": ".",
@@ -45,9 +33,9 @@
       "description": "Make a 300x300 admission or passport photo",
       "icons": [
         {
-          "sizes": "192x192",
-          "src": "assets/icon-192.png",
-          "type": "image/png"
+          "sizes": "any",
+          "src": "assets/icon.svg",
+          "type": "image/svg+xml"
         }
       ],
       "name": "Passport photo",
@@ -58,9 +46,9 @@
       "description": "Compress an image to an exact KB size",
       "icons": [
         {
-          "sizes": "192x192",
-          "src": "assets/icon-192.png",
-          "type": "image/png"
+          "sizes": "any",
+          "src": "assets/icon.svg",
+          "type": "image/svg+xml"
         }
       ],
       "name": "Compress to KB",
@@ -71,9 +59,9 @@
       "description": "Enhance and AI-enlarge a photo",
       "icons": [
         {
-          "sizes": "192x192",
-          "src": "assets/icon-192.png",
-          "type": "image/png"
+          "sizes": "any",
+          "src": "assets/icon.svg",
+          "type": "image/svg+xml"
         }
       ],
       "name": "Photo enhancer",
